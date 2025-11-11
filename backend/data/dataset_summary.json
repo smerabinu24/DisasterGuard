@@ -1,0 +1,28 @@
+{
+  "total_records": 2196,
+  "date_range": "2023-01-01 00:00:00 to 2024-01-01 00:00:00",
+  "regions": [
+    "Great Southern",
+    "Kimberley",
+    "Perth Metro",
+    "Pilbara",
+    "South West",
+    "Wheatbelt"
+  ],
+  "fire_incidents": "0",
+  "earthquake_events": "0",
+  "emergency_incidents": 0.0,
+  "features": [
+    "date",
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "rainfall",
+    "region",
+    "fire_occurred",
+    "fire_severity",
+    "earthquake_risk",
+    "incident_count",
+    "max_severity"
+  ]
+}
